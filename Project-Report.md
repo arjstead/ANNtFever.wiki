@@ -8,6 +8,6 @@ June 2017
 
 ## Contents
 
-1. Chapter 1 - [Background](https://github.com/arjstead/ANNtFever/wiki/Background#chapter-1---background)
+  Chapter 1 - [Background](https://github.com/arjstead/ANNtFever/wiki/Background#chapter-1---background)
 
-[References](https://github.com/arjstead/ANNtFever/wiki/References#references)
+  [References](https://github.com/arjstead/ANNtFever/wiki/References#references)

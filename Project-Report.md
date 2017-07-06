@@ -1,6 +1,6 @@
-### ANNt Fever Project Report
-# Alexander Stead
-# June 2017
+# ANNt Fever Project Report
+### Alexander Stead
+### June 2017
 
 ## Abstract
 

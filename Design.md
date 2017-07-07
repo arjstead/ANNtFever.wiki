@@ -18,3 +18,5 @@ The network will be implemented as a connection weight table and excitement tabl
 
 Expansion of the network will simply require an additional row and column in the table.
 
+The immediate issue that I see is that all spatial notion is lost, any neuron can connect to any other as opposed to connections existing between neighbouring neurons, which is what is predominantly seen in nature. The mutation mechanics may have to find some way of determining neighbours from the table and weighting mutations in favour of connecting neighbours.
+

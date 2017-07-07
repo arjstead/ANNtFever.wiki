@@ -10,7 +10,7 @@ There are some fundamental design decisions to make before development.
 
 I have decided on a direct encoding, meaning that the genotype will explicitly determine the phenotype as opposed to an indirect encoding which defines how to generate a network. This is because initially a relatively simple network will be used to control simple behaviour with few inputs and because evolution can handle all of the training and learning element. Once I have established the complexity of network required I will continue to add basic receptors and actuators to the most successful networks until I determine that the current approach is no longer feasible. 
 
-Furthermore, because I want the network to be able to expand and evolve the required characteristics the genotype needs to be able to expand and not be a fixed size.
+Furthermore, because I want the network to be able to expand and evolve the required characteristics, the genotype needs to be able to expand and not be a fixed size.
 
 ### 2. Network
 

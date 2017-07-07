@@ -1,6 +1,6 @@
 # Chapter 1 - Background
 
-Neuroevolution is the study of developing neural network structures using evolutionary algorithms. Much neural network design is still being done by experts to match the domain, by hand. The space of possible neural networks is large and the inevitability of novel domains, for which a more traditional network designs might not be effective, make the automation of network design desirable. This is a personal project which aims to explore this exciting field, using neuroevolution to control the behaviour of ants, and explore the biological evolution of behaviour and instinct.
+Neuroevolution is the study of developing neural network structures using evolutionary algorithms. Much neural network design is still being done by experts to match the domain, by hand. The space of possible neural networks is large and the inevitability of novel domains, for which a more traditional network design might not be effective, make the automation of network design desirable. This is a personal project which aims to explore this exciting field, using neuroevolution to control the behaviour of ants, and explore the biological evolution of behaviour and instinct.
 
 ***
 

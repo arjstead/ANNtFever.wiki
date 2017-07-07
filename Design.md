@@ -10,7 +10,11 @@ There are some fundamental design decisions to make before development.
 
 I have decided on a direct encoding, meaning that the genotype will explicitly determine the phenotype as opposed to an indirect encoding which defines how to generate a network. This is because initially a relatively simple network will be used to control simple behaviour with few inputs and because evolution can handle all of the training and learning element. Once I have established the complexity of network required I will continue to add basic receptors and actuators to the most successful networks until I determine that the current approach is no longer feasible. 
 
+Furthermore, because I want the network to be able to expand and evolve the required characteristics the genotype needs to be able to expand and not be a fixed size.
+
 ### 2. Network
 
 The network will be implemented as a connection weight table and excitement table. Each cycle a neuron will calculate its excitation by summing all of the excitement coming to it from all other neurons from the excitement table. It will calculate its output and update its connections on the excitement table as some function of its excitement and the weights on the connection weight table. 
+
+Expansion of the network will simply require an additional row and column in the table.
 

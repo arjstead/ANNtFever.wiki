@@ -8,15 +8,9 @@ There are some fundamental design decisions to make before development.
 
 ### 1. Genotype
 
-I have decided on a direct encoding, meaning that the genotype will explicitly determine the phenotype as opposed to an indirect encoding which defines how to generate a network. This is because initially a relatively simple network will be used to control simple behaviour with few inputs and because evolution can handle all of the training and learning element. Once I have established the complexity of network required I will continue to add basic receptors and actuators to the most successful networks until I determine that the current approach is no longer feasible. 
-
-Furthermore, because I want the network to be able to expand and evolve the required characteristics, the genotype needs to be able to expand and not be a fixed size.
+The genotype directly encodes the network in a similar manner to the NEAT methodology [3]. A genome is a variable number of node alleles and connection alleles which define the nodes and connections in the network. The data in each allele encodes one item on the graph and its parametres such as weight, bias, threshold and activation function. Due to the lack of a fixed structure, genetic history is encoded to be able to match genes that encode the same feature in different genomes. 
 
 ### 2. Network
 
-The network will be implemented as a connection weight table and excitement table. Each cycle a neuron will calculate its excitation by summing all of the excitement coming to it from all other neurons from the excitement table. It will calculate its output and update its connections on the excitement table as some function of its excitement and the weights on the connection weight table. 
 
-Expansion of the network will simply require an additional row and column in the table.
-
-The immediate issue that I see is that all spatial notion is lost, any neuron can connect to any other as opposed to connections existing between neighbouring neurons, which is what is predominantly seen in nature. The mutation mechanics may have to find some way of determining neighbours from the table and weighting mutations in favour of connecting neighbours.
 
